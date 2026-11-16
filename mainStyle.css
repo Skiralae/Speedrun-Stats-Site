@@ -83,10 +83,10 @@ body {
 
     text-align: center;
 }
-#gameOne, #gameFive {
+#game-1, #game-5 {
     border-left: 4px solid black;
 }
-#gameFour, #gameEight {
+#game-4, #game-8 {
     border-right: 4px solid black;
 }
 
