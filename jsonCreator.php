@@ -25,8 +25,8 @@ function getCoverArtUrl($gameTitle) {
     curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
     curl_setopt($ch, CURLOPT_TIMEOUT, 15);
     curl_setopt($ch, CURLOPT_FOLLOWLOCATION, true);
-    // Speedrun.com API docs specifically recommend setting a descriptive User-Agent
-    curl_setopt($ch, CURLOPT_USERAGENT, 'SpeedrunStatsSite/1.0');
+    //speedrun.com API docs say to use a descriptive user agent
+    curl_setopt($ch, CURLOPT_USERAGENT, 'SpeedrunUniqueStatsSite/1.0');
     curl_setopt($ch, CURLOPT_HTTPHEADER, ['Accept: application/json']);
     curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
     curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
@@ -76,7 +76,7 @@ function getCoverArtUrl($gameTitle) {
         ?? null;
 }
 
-// Function to fetch a player's profile icon from speedrun.com
+//function to fetch a player's pfp from speedrun.com
 function getPlayerIconUrl($playerName) {
     $cleanName = trim($playerName);
 
@@ -144,15 +144,18 @@ function getPlayerIconUrl($playerName) {
 
 
 
-// Create connection
+// create connection
 $conn = new mysqli($servername, $username, $password, $dbname);
 
-// Check connection
+//check connection
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
 
+//UC8
 //Games with most runs
+//
+
 $sql = "SELECT 
             g.gameName,
             COUNT(r.runId) AS totalRuns
@@ -197,7 +200,10 @@ if ($stmt) {
     echo "Query preparation failed: " . $conn->error;
 }
 
+//UC5
 //players with the most CURRENT records (copy pasted from below mostly)
+//
+
 $sql = "SELECT 
     u.userid,
     u.username,
@@ -253,7 +259,10 @@ if ($stmt) {
     echo "Query preparation failed: " . $conn->error;
 }
 
+//UC7
 //players with most that are placed
+//
+
 $sql = "SELECT 
     u.userid,
     u.username,
@@ -299,6 +308,54 @@ if ($stmt) {
 
     if (file_put_contents($filePath, $json_to_save) !== false) {
         echo "most_leaderboards.json file saved successfully.";
+    } else {
+        echo "Error: Could not write to file. Check folder permissions.";
+    }
+
+    //close statement
+    $stmt->close();
+} else {
+    echo "Query preparation failed: " . $conn->error;
+}
+
+//UC10
+//Games with most runs
+//
+
+$sql = "SELECT 
+            g.gameName,
+            COUNT(r.runId) AS totalRuns
+        FROM Games_data g
+        JOIN Runs_data r ON g.gameId = r.gameId
+        GROUP BY g.gameId, g.gameName
+        ORDER BY totalRuns DESC
+        LIMIT 8";
+
+//prepare statement
+$stmt = $conn->prepare($sql);
+$conn->set_charset("utf8mb4"); //just to prevent errors when encoding json
+$data = []; //assoc array to store the results in
+
+if ($stmt) {
+    //do the query
+    $stmt->execute();
+
+    //get the results
+    $result = $stmt->get_result();
+
+    //assoc array to encode into json
+    while ($row = $result->fetch_assoc()) {
+        $row['cover_art'] = getCoverArtUrl($row['gameName']);
+        $data[] = $row;
+    }
+
+    //encode into json
+    $json_to_save = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+    //save the json in the same directory
+    $filePath = __DIR__ . '/most_runs.json';
+
+    if (file_put_contents($filePath, $json_to_save) !== false) {
+        echo "most_runs.json saved successfully.";
     } else {
         echo "Error: Could not write to file. Check folder permissions.";
     }
