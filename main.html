@@ -13,20 +13,24 @@
 
       <div id = "sidebar">
         
+        <div>
+          <p id = "optionTitle"><b>STAT<br>OPTIONS</b></p>
+        </div>
+
         <div id = 'o1' class = 'optionButton' onclick = 'recordBreaks();'>
-          <p>Most Frequent Record Breaks</p>
+          <p>Most Record Breaks</p>
         </div>
 
         <div id = 'o2' class = 'optionButton' onclick = 'bestRuns();'>
-          <p>Best Runs</p>
+          <p>Biggest Gaps Between 1st &#38; 2nd</p>
         </div>
 
         <div id = 'o3' class = 'optionButton' onclick = 'bad();'>
-          <p>Worst Runs</p>
+          <p>Hilariously Bad Runs</p>
         </div>
 
         <div id = 'o4' class = 'optionButton' onclick = 'delinedPopularity();'>
-          <p>Shortest Unbroken Record</p>
+          <p>Fastest Record Breaks</p>
         </div>
 
         <div id = 'o5' class = 'optionButton' onclick = 'suddenSpring();'>
@@ -34,11 +38,11 @@
         </div>
 
         <div id = 'o6' class = 'optionButton' onclick = 'mostRecords();'>
-          <p>Most Records (Total)</p>
+          <p>Most Records (Current)</p>
         </div>
 
         <div id = 'o7' class = 'optionButton' onclick = 'mostRecordsBroken();'>
-          <p>Most Records Broken</p>
+          <p>Most Records (All Time)</p>
         </div>
 
         <div id = 'o8' class = 'optionButton' onclick = 'mostLeaderboards();'>
@@ -54,18 +58,18 @@
         </div>
 
         <div id = 'o11' class = 'optionButton' onclick = 'totalTime();'>
-          <p>Total Time for Category</p>
+          <p>Highest Total Runtime</p>
         </div>
 
       </div>
 
       <div id = "mainDiv">
 
-        <div id = "mainDivTop">
-          <p id = 'title'>Speedrun Records and Whatnot</p>
+        <div id = "titleBar">
+          <p id = 'title'>Favorite Games (Click to See Stats)</p>
         </div>
 
-        <div id = "mainDivBottom">
+        <div id = "mainAttraction">
           
           <div id = 'secondDivTop' class = 'gameSections'>
 
@@ -75,7 +79,7 @@
 
               <h2 id = 'head-1'>Celeste</h2>
 
-              <p id = 'content-1'>Celeste is a wonderful platformer that demonstrates the universal truth: all trans women deserve airdashes.</p>
+              <p id = 'content-1'></p>
             
             </div>
 
@@ -85,27 +89,27 @@
 
               <h2 id = 'head-2'>Hollow Knight</h2>
 
-              <p id = 'content-2'>In Hollow Knight, you are a little goober bug that goes to fight the sun.</p>
+              <p id = 'content-2'></p>
 
             </div>
 
             <div id = 'game-3' class = 'gameBox'>
               
-              <img id = 'img-3' src = "https://www.speedrun.com/static/game/y65r7g81/cover.jpg?v=07cf3f1">
+              <img id = 'img-3' src = "https://www.speedrun.com/static/game/76rkwed8/cover.png?v=32205af">
 
-              <h2 id = 'head-3'>Hollow Knight: Silksong'</h2>
+              <h2 id = 'head-3'>NieR: Automata</h2>
 
-              <p id = 'content-3'>Silksong is the journey of a very very very scary spider.</p>
+              <p id = 'content-3'></p>
               
             </div>
 
             <div id = 'game-4' class = 'gameBox'>
               
-              <img id = 'img-4' src = "https://www.speedrun.com/static/game/yd4on3g1/cover.png?v=9cb4e01">
+              <img id = 'img-4' src = "https://www.speedrun.com/static/game/o1y9okr6/cover.png?v=fb81928">
 
-              <h2 id = 'head-4'>Noita</h2>
+              <h2 id = 'head-4'>Hades</h2>
 
-              <p id = 'content-4'>Noita always ends in death.</p>
+              <p id = 'content-4'></p>
 
             </div>
 
@@ -119,27 +123,27 @@
               
               <h2 id = 'head-5'>Terraria</h2>
 
-              <p id = 'content-5'>Terraria is a wonderful game about destroying eldritch beings with weird rocks you found.</p>
+              <p id = 'content-5'></p>
             
             </div>
 
             <div id = 'game-6' class = 'gameBox'>
               
-              <img id = 'img-6' src = "https://calamitymod.wiki.gg/images/Site-logo.png?5b3cff">
+              <img id = 'img-6' src = "https://www.speedrun.com/static/game/j1llqye1/cover.png?v=417c3e0">
 
-              <h2 id = 'head-6'>Calamity Mod</h2>
+              <h2 id = 'head-6'>Slay the Spire</h2>
 
-              <p id = 'content-6'>On this day I am become Terrarian, death, slayer of Moons, extinguisher of Suns, devourer of Devourers, burner of Witches.</p>
+              <p id = 'content-6'></p>
 
             </div>
 
             <div id = 'game-7' class = 'gameBox'>
               
-              <img id = 'img-7' src = "https://www.speedrun.com/static/game/9d3q7e1l/cover.png?v=6e896f7">
+              <img id = 'img-7' src = "https://www.speedrun.com/static/game/m1mxzj62/cover.png?v=ce66f11">
 
-              <h2 id = 'head-7'>Stardew Valley</h2>
+              <h2 id = 'head-7'>XCOM: Enemy Unknown</h2>
 
-              <p id = 'content-7'>Stardew Valley is a lovely valley where you grow crops, raise animals, and singlehandedly decide the economy of an entire small town.</p>
+              <p id = 'content-7'></p>
 
             </div>
 
@@ -149,7 +153,9 @@
 
               <h2 id = 'head-8'>Portal</h2>
 
-              <p id = 'content-8'>Cave Johnson here: Portal is an awesome game. Lab boys cooked it up few year ago and I gotta tell ya: it slaps. Cave Johnson: we're done here.</p>
+              <p id = 'content-8'>Cave Johnson here: Portal is an awesome game. 
+                Lab boys cooked it up few year ago and I gotta tell ya, it slaps. 
+                Cave Johnson: we're done here.</p>
               
             </div>
           

@@ -2,10 +2,10 @@ function buttonColorUpdater(which) {
     let btns = document.querySelectorAll('.optionButton');
 
     btns.forEach(btn => {
-        btn.style.backgroundColor = 'darkgreen';
+        btn.style.backgroundColor = '#66BB6A';
     });
 
-    document.getElementById(which).style.backgroundColor = 'limegreen';
+    document.getElementById(which).style.backgroundColor = '#A5D6A7';
 
 }
 
@@ -15,14 +15,17 @@ function formatTime(totalSeconds) {
   const minutes = Math.floor((totalSeconds % 3600) / 60);
   const seconds = Math.floor(totalSeconds % 60);
 
-  return [days, hours, minutes, seconds]
+  return (days + "d, " + hours + "hrs, " + minutes + "m, " + seconds + "s");
+
+  /*return [days, hours, minutes, seconds]
     .map(val => String(val).padStart(2, '0'))
-    .join(':');
+    .join(':');*/
 }
+
 
 function recordBreaks() {
     buttonColorUpdater('o1');
-    document.getElementById('title').textContent = "Games with the Most Frequently Broken Records";
+    document.getElementById('title').textContent = "Games with the Most Broken Records";
     fetch('./most_game_records.json')
     .then(response => {
       if (!response.ok) {
@@ -51,7 +54,7 @@ function recordBreaks() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `Total 1st Place Runs: ${Number(player.totalWrsSet).toLocaleString()}`;
+          contentEl.textContent = `Record has been broken ${Number(player.totalWrsSet).toLocaleString()} times.`;
         }
       });
     })
@@ -60,7 +63,7 @@ function recordBreaks() {
 
 function bestRuns() {
     buttonColorUpdater('o2');
-    document.getElementById('title').textContent = "Games with the highest gap between 1st and 2nd";
+    document.getElementById('title').textContent = "Games with the Highest Gap Between First and Second";
     fetch('./best_runs.json')
     .then(response => {
       if (!response.ok) {
@@ -89,7 +92,7 @@ function bestRuns() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `First place is: ${Number(game.pctFasterThanSecond).toLocaleString()}% faster than second`;
+          contentEl.textContent = `First place is ${Number(game.pctFasterThanSecond).toLocaleString()}% faster than second.`;
         }
       });
     })
@@ -98,7 +101,7 @@ function bestRuns() {
 
 function bad() {
   buttonColorUpdater('o3');
-  document.getElementById('title').textContent = "Some of the most Hilariously Bad Runs";
+  document.getElementById('title').textContent = "Hilariously Bad Runs";
   fetch('./worst_runs.json')
     .then(response => {
       if (!response.ok) {
@@ -127,7 +130,7 @@ function bad() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `Last place is: ${Number(game.pctSlowerThanSecondWorst).toLocaleString()}% slower than the next slowest`;
+          contentEl.textContent = `Last place is ${Number(game.pctSlowerThanSecondWorst).toLocaleString()}% slower than the second slowest.`;
         }
       });
     })
@@ -136,7 +139,7 @@ function bad() {
 
 function delinedPopularity() {
     buttonColorUpdater('o4');
-    document.getElementById('title').textContent = "Games with the fastest record breaks";
+    document.getElementById('title').textContent = "Games with the Fastest Record Breaks";
     fetch('./shortest_record.json')
     .then(response => {
       if (!response.ok) {
@@ -165,7 +168,7 @@ function delinedPopularity() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `Record held for 0 seconds by: ${player.playerUsername.toLocaleString()}`;
+          contentEl.textContent = `Record held for 0 seconds by ${player.playerUsername.toLocaleString()}.`;
         }
       });
     })
@@ -174,7 +177,7 @@ function delinedPopularity() {
 
 function suddenSpring() {
     buttonColorUpdater('o5');
-    document.getElementById('title').textContent = "Games where you spend the most time not In-Game";
+    document.getElementById('title').textContent = "Games with the Least Time Spent In-Game";
     fetch('./most_menus.json')
     .then(response => {
       if (!response.ok) {
@@ -203,7 +206,7 @@ function suddenSpring() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `Percent of run spent not in-game: ${Number(game.pctNonGameplayTime).toLocaleString()}%`;
+          contentEl.textContent = `Gameplay is ${Number(game.pctNonGameplayTime).toLocaleString()}% cutscenes.`;
         }
       });
     })
@@ -212,7 +215,7 @@ function suddenSpring() {
 
 function mostRecords() {
     buttonColorUpdater('o6');
-    document.getElementById('title').textContent = "Players with the Most Records (Currently)";
+    document.getElementById('title').textContent = "Players with the Most Records (Currently) (Includes Joke Runs)";
     fetch('./most_records.json')
     .then(response => {
       if (!response.ok) {
@@ -241,7 +244,7 @@ function mostRecords() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `Total Current 1st Place Runs: ${Number(player.gamesOnLeaderboard).toLocaleString()}`;
+          contentEl.textContent = `${Number(player.gamesOnLeaderboard).toLocaleString()} Current First Place Runs`;
         }
       });
     })
@@ -250,7 +253,7 @@ function mostRecords() {
 
 function mostRecordsBroken() {
     buttonColorUpdater('o7');
-    document.getElementById('title').textContent = "Players with the Most Records of all time (no joke categories)";
+    document.getElementById('title').textContent = "Players with the Most Records (Of All Time) (Excluding Joke Runs)";
     fetch('./most_records_ever.json')
     .then(response => {
       if (!response.ok) {
@@ -279,7 +282,7 @@ function mostRecordsBroken() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `Total 1st Place Runs: ${Number(player.totalWrsSet).toLocaleString()}`;
+          contentEl.textContent = `${Number(player.totalWrsSet).toLocaleString()} First Place Runs`;
         }
       });
     })
@@ -317,7 +320,7 @@ function mostLeaderboards() {
   
         //update the <p> content with totalRuns or a description
         if (contentEl) {
-          contentEl.textContent = `Total Runs on Leaderboards: ${Number(player.gamesOnLeaderboard).toLocaleString()}`;
+          contentEl.textContent = `${Number(player.gamesOnLeaderboard).toLocaleString()} Runs on a Leaderboard`;
         }
       });
     })

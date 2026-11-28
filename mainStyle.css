@@ -1,95 +1,100 @@
 body {
-    margin-top: 0;
-    margin-bottom: 0;
-    background-color: red;
+    margin: 0;
+    background-color: #C8E6C9;
 }
 
 #pageContainer {
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
 }
 
 #sidebar {
     display: flex;
     flex-direction: column;
     height: 100vh;
-
-    background-color: purple;
 }
-#sidebar div {
+
+#optionTitle {
     display: flex;
     flex-direction: column;
     align-items: center;
 
-    background-color: darkgreen;
+    background-color: rgb(172, 188, 204);
+    text-align: center;
+
+    margin: 2px;
+    border: 3px solid black;
+}
+
+.optionButton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: #66BB6A;
+    text-align: center;
 
     margin: 2px;
     padding-left: 4px;
     padding-right: 4px;
     border: 3px solid black;
+    border-radius: 20%;
 
     /*turn into button*/
     cursor: pointer;
 }
 /*turn into button*/
-#sidebar div:hover {
-    background-color: green;
+.optionButton:hover {
+    background-color: #81C784;
 }
-#sidebar div.p {
+.optionButton.p {
     font-size: larger;
-    text-align: center;
 }
 
 #mainDiv {
     display: flex;
     flex-direction: column;
-    height: 100vh;
-    max-width: 85%;
+    height: 99vh;
+    min-width: 88%;
+    max-width: 88%;
     flex-grow: 1;
-
+    margin: 2px;
 }
-#mainDivTop {
+#titleBar {
     display: flex;
     flex-direction: column;
     align-items: center;
 
     font-size: larger;
     text-align: center;
+    font-weight: bold;
 
-    background-color: yellow;
-    border-bottom: 2px solid black;
-    border-left: 4px solid black;
-    border-right: 4px solid black;
+    background: linear-gradient(to right, #FF6663, #FEB114, #FDFD97, #9EE0E9, #9EC1CF, #CC99C9);
+    border: 4px solid black;
 }
-#mainDivBottom {
+#mainAttraction {
     flex-grow: 1;
     display: flex;
     flex-direction: column;
-
 }
 .gameSections {
     flex: 1;
     display: flex;
     flex-direction: row;
-
-    background-color: orange;
 }
 .gameBox {
     flex: 1;
 
     padding: 2px;
-    background-color: orchid;
-    border: 2px solid black;
+    margin: 1px;
+    border: 3px solid black;
+    border-radius: 15%;
+
+    background-color: #B2DFDB;
 
     text-align: center;
 }
-#game-1, #game-5 {
-    border-left: 4px solid black;
-}
-#game-4, #game-8 {
-    border-right: 4px solid black;
-}
-
 
 img {
     max-width: 200px;
