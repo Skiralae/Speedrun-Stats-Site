@@ -1,0 +1,90 @@
+[
+    {
+        "playerId": "v810kzqx",
+        "playerUsername": "j0zzz",
+        "gameName": "Quake",
+        "categoryName": "Nightmare Run",
+        "levelName": "e2m6",
+        "subCategoryLabel": null,
+        "totalWrsSet": 4,
+        "totalTimeHeld": "846698466",
+        "player_art": null
+    },
+    {
+        "playerId": "18vzldvj",
+        "playerUsername": "Pembroke",
+        "gameName": "Caesar III",
+        "categoryName": "Hard",
+        "levelName": "Massilia",
+        "subCategoryLabel": null,
+        "totalWrsSet": 1,
+        "totalTimeHeld": "821988066",
+        "player_art": null
+    },
+    {
+        "playerId": "xyo6r0nj",
+        "playerUsername": "Podrob",
+        "gameName": "POD: Planet of Death",
+        "categoryName": "3 Laps",
+        "levelName": "DownTown",
+        "subCategoryLabel": null,
+        "totalWrsSet": 2,
+        "totalTimeHeld": "817927266",
+        "player_art": null
+    },
+    {
+        "playerId": "xyo6r0nj",
+        "playerUsername": "Podrob",
+        "gameName": "POD: Planet of Death",
+        "categoryName": "3 Laps",
+        "levelName": "Fallen",
+        "subCategoryLabel": null,
+        "totalWrsSet": 6,
+        "totalTimeHeld": "815594466",
+        "player_art": null
+    },
+    {
+        "playerId": "7j4w0gvx",
+        "playerUsername": "Konqrr",
+        "gameName": "Tekken 3",
+        "categoryName": "Time Attack",
+        "levelName": "Law",
+        "subCategoryLabel": null,
+        "totalWrsSet": 1,
+        "totalTimeHeld": "813866466",
+        "player_art": null
+    },
+    {
+        "playerId": "7j4w0gvx",
+        "playerUsername": "Konqrr",
+        "gameName": "Tekken 3",
+        "categoryName": "Time Attack",
+        "levelName": "Yoshimitsu",
+        "subCategoryLabel": null,
+        "totalWrsSet": 1,
+        "totalTimeHeld": "813866466",
+        "player_art": null
+    },
+    {
+        "playerId": "7j4w0gvx",
+        "playerUsername": "Konqrr",
+        "gameName": "Tekken 3",
+        "categoryName": "Time Attack",
+        "levelName": "Julia",
+        "subCategoryLabel": null,
+        "totalWrsSet": 1,
+        "totalTimeHeld": "813866466",
+        "player_art": null
+    },
+    {
+        "playerId": "7j4w0gvx",
+        "playerUsername": "Konqrr",
+        "gameName": "Tekken 3",
+        "categoryName": "Time Attack",
+        "levelName": "Anna",
+        "subCategoryLabel": null,
+        "totalWrsSet": 1,
+        "totalTimeHeld": "813866466",
+        "player_art": null
+    }
+]

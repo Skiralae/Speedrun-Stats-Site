@@ -1,0 +1,90 @@
+[
+    {
+        "gameName": "Rocket League Sideswipe",
+        "categoryName": "Novice (Heatseeker)",
+        "subCategoryLabel": null,
+        "wrHolder": "umr_1000",
+        "firstPlaceSec": "73.350",
+        "secondPlaceSec": "194.517",
+        "leadMarginSec": "121.17",
+        "pctFasterThanSecond": "62.29",
+        "cover_art": "https:\/\/www.speedrun.com\/static\/game\/o1yj5rk1\/cover?v=dd29e37"
+    },
+    {
+        "gameName": "Two Player Games: The Challenge",
+        "categoryName": "Duo Any%",
+        "subCategoryLabel": null,
+        "wrHolder": "Zambrini",
+        "firstPlaceSec": "32.467",
+        "secondPlaceSec": "63.167",
+        "leadMarginSec": "30.70",
+        "pctFasterThanSecond": "48.60",
+        "cover_art": "https:\/\/www.speedrun.com\/static\/game\/k6q4399d\/cover?v=e6c5a71"
+    },
+    {
+        "gameName": "Two Player Games: The Challenge",
+        "categoryName": "Duo Any%",
+        "subCategoryLabel": null,
+        "wrHolder": "killerkun...",
+        "firstPlaceSec": "19.500",
+        "secondPlaceSec": "32.933",
+        "leadMarginSec": "13.43",
+        "pctFasterThanSecond": "40.79",
+        "cover_art": "https:\/\/www.speedrun.com\/static\/game\/k6q4399d\/cover?v=e6c5a71"
+    },
+    {
+        "gameName": "Sunblaze",
+        "categoryName": "Any%",
+        "subCategoryLabel": null,
+        "wrHolder": "auroradash",
+        "firstPlaceSec": "682.755",
+        "secondPlaceSec": "1145.332",
+        "leadMarginSec": "462.58",
+        "pctFasterThanSecond": "40.39",
+        "cover_art": "https:\/\/www.speedrun.com\/static\/game\/9d388kg1\/cover?v=2dc7304"
+    },
+    {
+        "gameName": "DEFRAG",
+        "categoryName": "CPM",
+        "subCategoryLabel": null,
+        "wrHolder": "TuttyFrutty",
+        "firstPlaceSec": "207.800",
+        "secondPlaceSec": "337.128",
+        "leadMarginSec": "129.33",
+        "pctFasterThanSecond": "38.36",
+        "cover_art": null
+    },
+    {
+        "gameName": "Sunblaze",
+        "categoryName": "Any%",
+        "subCategoryLabel": null,
+        "wrHolder": "Symystery",
+        "firstPlaceSec": "165.137",
+        "secondPlaceSec": "255.979",
+        "leadMarginSec": "90.84",
+        "pctFasterThanSecond": "35.49",
+        "cover_art": null
+    },
+    {
+        "gameName": "Two Player Games: The Challenge",
+        "categoryName": "Duo Any%",
+        "subCategoryLabel": null,
+        "wrHolder": "killerkun...",
+        "firstPlaceSec": "14.833",
+        "secondPlaceSec": "22.700",
+        "leadMarginSec": "7.87",
+        "pctFasterThanSecond": "34.66",
+        "cover_art": null
+    },
+    {
+        "gameName": "DEFRAG",
+        "categoryName": "CPM",
+        "subCategoryLabel": null,
+        "wrHolder": "XYLIGAN",
+        "firstPlaceSec": "455.896",
+        "secondPlaceSec": "687.312",
+        "leadMarginSec": "231.42",
+        "pctFasterThanSecond": "33.67",
+        "cover_art": null
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "gameName": "Seterra (Old Version)",
+        "categoryName": "Pin",
+        "levelName": "Northern Europe: Countries",
+        "subCategoryLabel": null,
+        "sampleRuns": 3,
+        "avgRealTimeSec": "37900.00",
+        "avgInGameTimeSec": "10.67",
+        "avgGapSec": "37889.33",
+        "pctNonGameplayTime": "99.97",
+        "cover_art": null
+    },
+    {
+        "gameName": "Golf Zero",
+        "categoryName": "Gold medal",
+        "levelName": "Level 76",
+        "subCategoryLabel": null,
+        "sampleRuns": 4,
+        "avgRealTimeSec": "11040.00",
+        "avgInGameTimeSec": "4.02",
+        "avgGapSec": "11035.98",
+        "pctNonGameplayTime": "99.96",
+        "cover_art": null
+    },
+    {
+        "gameName": "Heroes of Might and Magic III: In-Game Days",
+        "categoryName": "Easy",
+        "levelName": "Guardian Angels, Any%",
+        "subCategoryLabel": null,
+        "sampleRuns": 3,
+        "avgRealTimeSec": "181.47",
+        "avgInGameTimeSec": "0.11",
+        "avgGapSec": "181.36",
+        "pctNonGameplayTime": "99.94",
+        "cover_art": null
+    },
+    {
+        "gameName": "The SpongeBob SquarePants Movie (3D Game)",
+        "categoryName": "Any%",
+        "levelName": "Drivin' and Cryin'",
+        "subCategoryLabel": null,
+        "sampleRuns": 4,
+        "avgRealTimeSec": "63.70",
+        "avgInGameTimeSec": "0.04",
+        "avgGapSec": "63.66",
+        "pctNonGameplayTime": "99.93",
+        "cover_art": null
+    },
+    {
+        "gameName": "The SpongeBob SquarePants Movie (3D Game)",
+        "categoryName": "Any%",
+        "levelName": "Monster Filled Trench",
+        "subCategoryLabel": null,
+        "sampleRuns": 3,
+        "avgRealTimeSec": "69.84",
+        "avgInGameTimeSec": "0.26",
+        "avgGapSec": "69.58",
+        "pctNonGameplayTime": "99.63",
+        "cover_art": null
+    },
+    {
+        "gameName": "The SpongeBob SquarePants Movie (3D Game)",
+        "categoryName": "Any%",
+        "levelName": "Wasteland Race",
+        "subCategoryLabel": null,
+        "sampleRuns": 5,
+        "avgRealTimeSec": "94.39",
+        "avgInGameTimeSec": "0.71",
+        "avgGapSec": "93.67",
+        "pctNonGameplayTime": "99.13",
+        "cover_art": null
+    },
+    {
+        "gameName": "Cat Bird Category Extensions",
+        "categoryName": "Minimal Jumps",
+        "levelName": "Spider Web",
+        "subCategoryLabel": null,
+        "sampleRuns": 3,
+        "avgRealTimeSec": "60.30",
+        "avgInGameTimeSec": "4.67",
+        "avgGapSec": "55.63",
+        "pctNonGameplayTime": "92.26",
+        "cover_art": null
+    },
+    {
+        "gameName": "Ms. Pac-Man: Maze Madness",
+        "categoryName": "Time Trial",
+        "levelName": "Watch Your Pac",
+        "subCategoryLabel": null,
+        "sampleRuns": 3,
+        "avgRealTimeSec": "109.33",
+        "avgInGameTimeSec": "8.67",
+        "avgGapSec": "100.67",
+        "pctNonGameplayTime": "91.96",
+        "cover_art": null
+    }
+]
