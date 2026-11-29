@@ -2,7 +2,7 @@ function buttonColorUpdater(which) {
     let btns = document.querySelectorAll('.optionButton');
 
     btns.forEach(btn => {
-        btn.style.backgroundColor = '#66BB6A';
+        btn.style.backgroundColor = '';
     });
 
     document.getElementById(which).style.backgroundColor = '#A5D6A7';
